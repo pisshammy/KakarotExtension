@@ -1,5 +1,5 @@
 {
-  "buildTime": "2026-12-13T12:11:00.409Z",
+  "buildTime": "2026-12-13T12:16:50.942Z",
   "builtWith": {
     "toolchain": "1.0.0-alpha.91",
     "types": "1.0.0-alpha.91"
@@ -98,8 +98,8 @@
       "id": "Hentai2read"
     },
     {
-      "name": "Hitomi",
-      "description": "Development stopped on this repo. Check the settings page for a direct link to the new repo hosting updated NHentai and Hitomi sources.",
+      "name": "Hitomi (Deprecated)",
+      "description": "Development stopped. Please switch to the repo linked in settings.",
       "version": "1.6.2",
       "icon": "icon.png",
       "language": "multi",
@@ -275,8 +275,8 @@
       "id": "Mangak"
     },
     {
-      "name": "NHentai",
-      "description": "Development stopped on this repo. Check the settings page for a direct link to the new repo hosting updated NHentai and Hitomi sources.",
+      "name": "NHentai (Deprecated)",
+      "description": "Development stopped. Please switch to the repo linked in settings.",
       "version": "2.9.2",
       "icon": "icon.png",
       "language": "multi",
